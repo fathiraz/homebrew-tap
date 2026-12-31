@@ -3,14 +3,14 @@ class Bloopsub < Formula
   homepage "https://fathiraz.github.io/bloopsub/"
 
   if OS.mac?
-    url "https://github.com/fathiraz/bloopsub/releases/download/v0.1.0/bloopsub-v0.1.0-macos-arm64", using: :nounzip
-    sha256 "fea1bb1c002c261eb678d97d6eef09400b74090479a97b884b007a4321f5e709"
+    url "https://github.com/fathiraz/bloopsub/releases/download/v0.1.1/bloopsub-v0.1.1-macos-arm64", using: :nounzip
+    sha256 "5304be69d9e6a3b536d28b8381ae34e0707e2294b611331f5e46da546144ac7a"
   else
-    url "https://github.com/fathiraz/bloopsub/releases/download/v0.1.0/bloopsub-v0.1.0-linux-x86_64", using: :nounzip
-    sha256 "8397a757ab72596c6cfcf64cc6ecb537a587ca7939a7acf3397574edd233a9d4"
+    url "https://github.com/fathiraz/bloopsub/releases/download/v0.1.1/bloopsub-v0.1.1-linux-x86_64", using: :nounzip
+    sha256 "cb7b0059b91d40344d394aad6137f192f74f59ef088861d8bde9d2f6824294a8"
   end
 
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
